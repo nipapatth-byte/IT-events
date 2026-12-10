@@ -35,11 +35,7 @@ body::-webkit-scrollbar {
     border-bottom:  2px solid;
     border-image: linear-gradient(90deg, #00d4ff, #7b2fff,#ff6b35, #f0a500) 1;
 }
-.event-group {
-    display: flex;
-    align-items: center;
-    gap: 0; 
-}
+
 .event {
     text-shadow: #00d9ffe3 0px 0px 10px; /* Xเงาเยื้องซ้าย/ขวา (+ = ขวา, - = ซ้าย)      Yเงาเยื้องบน/ล่าง (+ = ล่าง, - = บน)  เบลอ*/
     background: linear-gradient(90deg, #00d4ff, #7b2fff);
